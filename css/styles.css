@@ -1300,8 +1300,9 @@ p:last-child {
 
 .mobile-sticky-bar .btn {
   flex: 1;
-  padding: 11px 12px;
-  font-size: 14px;
+  padding: 11px 8px;
+  font-size: 13px;
+  gap: 6px;
 }
 
 /* ==========================================================================
